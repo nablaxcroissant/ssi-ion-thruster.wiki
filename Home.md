@@ -23,9 +23,8 @@ Highly recommend a read through or even a skim because there are some great pict
 
 # Subsystems
 * [Fuel Feed System](fuel.md)
-* [RF Coil System](coil.md)
+* [RF Coil Electrical](coil.md)
 * [RF Coil Mechanical](coil_mech.md)
-* [RF Power Amplifier](rf_amp.md)
 * [Neutralizer Cathode Mechanical](cathode_mech.md)
 * [Neutralizer Cathode Power & Feedback](cathode_av.md)
 * [Bias Grid Electrical](grid_av.md)
