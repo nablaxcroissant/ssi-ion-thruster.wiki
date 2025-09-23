@@ -22,8 +22,8 @@ A University of Tromso student thesis outlining a design that they did not appar
 Highly recommend a read through or even a skim because there are some great pictures and diagrams.
 
 # Subsystems
-* [Fuel Feed System](Fuel Feed System)
-* [RF Coil Electrical](RF Coil Electrical)
+* [Fuel Feed System](Fuel-Feed-System)
+* [RF Coil Electrical](RF-Coil-Electrical)
 * [RF Coil Mechanical](coil_mech.md)
 * [Neutralizer Cathode Mechanical](cathode_mech.md)
 * [Neutralizer Cathode Power & Feedback](cathode_av.md)
